@@ -16,7 +16,7 @@ class KMeans:
         """Run K-Means clustering."""
         X = np.array(X, dtype=float)
         n_samples = len(X)
-
+        #hello
         # STEP 1: Initialize random centroids
         random_indices = np.random.choice(n_samples, self.k, replace=False)
         self.centroids_ = X[random_indices].copy()
